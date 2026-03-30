@@ -7,7 +7,7 @@ import pageObjects.CourseDetailsPage;
 import pageObjects.HomePage;
 import pageObjects.ResultsPage;
 
-public class TC_012_ProjectStepsExtraction extends BaseTest {
+public class    TC_012_ProjectStepsExtraction extends BaseTest {
     //By Irfan
     CourseDetailsPage courseDetailsPage;
     HomePage homePage;
